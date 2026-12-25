@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night_top">#090C1C</color>
+    <color name="night_mid">#141B38</color>
+    <color name="night_horizon">#29335E</color>
+    <color name="moon_glow">#FFF4D2</color>
+    <color name="accent_cyan">#3BE8D0</color>
+    <color name="accent_crimson">#E63946</color>
+    <color name="accent_gold">#FFD166</color>
+    <color name="silhouette_black">#06080F</color>
+</resources>

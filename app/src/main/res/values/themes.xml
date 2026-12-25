@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShadowBladeNinja" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/silhouette_black</item>
+        <item name="android:statusBarColor">@color/silhouette_black</item>
+        <item name="android:navigationBarColor">@color/silhouette_black</item>
+    </style>
+</resources>

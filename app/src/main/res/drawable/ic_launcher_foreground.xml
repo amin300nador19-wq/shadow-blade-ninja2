@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ninja silhouette head and glowing scarf -->
+    <path
+        android:fillColor="#3BE8D0"
+        android:pathData="M48,51 C34,53 26,48 20,56 C27,57 35,59 47,56 Z" />
+    <path
+        android:fillColor="#06080F"
+        android:pathData="M44,44 C44,36 64,36 64,44 C64,51 60,55 54,55 C48,55 44,51 44,44 Z" />
+    <path
+        android:fillColor="#06080F"
+        android:pathData="M42,56 L66,56 L62,82 L46,82 Z" />
+    <!-- Glowing katana -->
+    <path
+        android:strokeColor="#3BE8D0"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M58,64 L88,36" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,43 L53,44 L48,45 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,43 L55,44 L60,45 Z" />
+</vector>
